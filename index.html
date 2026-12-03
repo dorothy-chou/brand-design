@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dorothy Chou — Brand Design Portfolio</title>
+<meta name="description" content="Brand designer and art director: identity systems, typography, packaging, motion and campaign systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{--paper:#f7f3ec;--ink:#26231f;--muted:#7d7569;--line:#ddd5c8;--green:#2f3b32;--gold:#a8874a;--card:#fffdf9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:300 16px/1.6 Jost,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+figure img{width:100%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+.kicker{font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.display{font-family:"Barlow Condensed",Arial Narrow,sans-serif;font-weight:600;text-transform:uppercase;line-height:.92}
+h2.display{font-size:clamp(40px,6vw,72px);margin:10px 0 14px;text-wrap:balance}
+h3.display{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}
+.dek{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(20px,2.2vw,26px);line-height:1.3;max-width:760px}
+p{max-width:68ch}
+.muted{color:var(--muted)}
+.cap{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.grid{display:grid;gap:16px}.grid>*{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sub{margin-top:56px}
+.panel{background:#fff;border:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.facts{border-top:1px solid var(--line);margin-top:20px}
+.facts div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts b{font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+header{padding:20px 0;position:sticky;top:0;background:rgba(247,243,236,.94);backdrop-filter:blur(6px);z-index:10;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.logo{font-family:"Barlow Condensed";font-weight:600;font-size:24px;text-transform:uppercase;text-decoration:none}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{padding:72px 0 64px;border-top:0}
+.hero h1{font-size:clamp(54px,10vw,128px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{border:1px solid var(--line);background:var(--card);padding:6px 12px;font-size:13px;border-radius:999px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;border:1px solid var(--ink);padding:12px 20px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
+.btn.dark{background:var(--ink);color:var(--paper)}
+.index{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:44px}
+.index a{background:var(--paper);padding:20px;text-decoration:none;display:block}
+.index a:hover{background:var(--card)}
+.index .n{font-family:"Cormorant Garamond";font-style:italic;color:var(--gold);font-size:20px}
+.index strong{display:block;font-family:"Barlow Condensed";font-weight:600;text-transform:uppercase;font-size:24px;margin:2px 0 4px}
+.index span{font-size:13px;color:var(--muted)}
+.dark-band{background:var(--green);color:#f1ece2}
+.dark-band .kicker,.dark-band .cap,.dark-band .muted{color:rgba(241,236,226,.7)}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;background:#ece6dc;padding:28px}
+.phones img{border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+/* films */
+.film{position:relative;background:#111}
+.playbtn{position:absolute;left:50%;top:84%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;border:1px solid rgba(255,255,255,.85);background:rgba(20,18,16,.55);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.playbtn svg{width:22px;height:22px;margin-left:4px;fill:#fff}
+.film.playing .playbtn{display:none}
+.motion{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.motion video{aspect-ratio:9/16;width:100%;object-fit:cover;background:#f4f2ee}
+.motion figcaption{font-size:14px;margin-top:10px}.motion figcaption b{display:block;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+footer{padding:80px 0 60px;border-top:1px solid var(--line)}
+footer .display{font-size:clamp(44px,8vw,96px)}
+@media (max-width:900px){
+  .g3,.g4,.motion,.index{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g2{grid-template-columns:1fr}
+  section{padding:64px 0}
+}
+@media (max-width:520px){
+  .g3,.g4,.index{grid-template-columns:1fr}
+  .phones{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px}
+  .facts div{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Dorothy Chou</a>
+    <nav><a href="#preena">Preena</a><a href="#forme">Forme Studio</a><a href="#doty">Doty Chou Objects</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Brand Design &middot; Art Direction &middot; New York</div>
+    <h1 class="display">Brand systems,<br>built to scale</h1>
+    <p class="dek" style="margin-top:20px">I design brand expression systems (typography, color, layout, photography and motion) and carry them consistently across product, campaign, packaging and print.</p>
+    <div class="chips"><span>Identity &amp; wordmarks</span><span>Design guidelines</span><span>Typography &amp; layout</span><span>Color systems</span><span>Photography direction</span><span>Motion graphics</span><span>Packaging &amp; print</span><span>Campaign systems</span><span>AI-assisted workflows</span></div>
+    <div class="cta">
+      <a class="btn dark" href="#preena">See the work</a>
+      <a class="btn" href="https://dorothy-chou.github.io/ai-production/" target="_blank" rel="noopener">AI production work</a>
+      <a class="btn" href="https://www.linkedin.com/in/dorothy-chou-447344b1/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="index">
+      <a href="#preena"><span class="n">01</span><strong>Preena</strong><span>Identity, design guideline and motion films for an AI product</span></a>
+      <a href="#forme"><span class="n">02</span><strong>Forme Studio</strong><span>Jewelry brand system: print, storefront and campaigns</span></a>
+      <a href="#doty"><span class="n">03</span><strong>Doty Chou Objects</strong><span>Packaging system and collection imagery</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PREENA -->
+<section id="preena">
+  <div class="wrap">
+    <div class="kicker">01 &middot; AI product brand</div>
+    <h2 class="display">Preena</h2>
+    <p class="dek">An identity and design guideline for an AI product, so every screen, film and campaign looks like one brand: calm, real, on paper.</p>
+    <div class="facts">
+      <div><b>Role</b><span>Founder and designer: wordmark, color, typography, photography direction, UI look and motion films.</span></div>
+      <div><b>System</b><span>A written design guideline with four brand rules, color and type tokens, logo usage, photography and motion.</span></div>
+    </div>
+
+    <figure class="sub panel"><img src="assets/img/preena-guide-cover.jpg" alt="Preena design guideline cover: Calm, real, on paper" loading="lazy"></figure>
+    <p class="cap">Design guideline &middot; cover</p>
+
+    <div class="grid g2 sub" style="margin-top:28px">
+      <figure><div class="panel"><img src="assets/img/preena-logo-panel.jpg" alt="Preena wordmark on light, on green and at small sizes" loading="lazy"></div><figcaption class="cap">Wordmark &middot; lowercase serif with a gold dot; light, green and minimum size</figcaption></figure>
+      <figure><div class="panel"><img src="assets/img/preena-palette.jpg" alt="Preena color palette: mostly light, green leads" loading="lazy"></div><figcaption class="cap">Color &middot; &ldquo;mostly light, green leads&rdquo;, with usage rules per token</figcaption></figure>
+      <figure><div class="panel"><img src="assets/img/preena-type.jpg" alt="Preena typography: Cormorant Garamond headline with green italic accent line, Inter body" loading="lazy"></div><figcaption class="cap">Type &middot; serif headline, green italic second line, Inter for UI</figcaption></figure>
+      <figure><div class="panel"><img src="assets/img/preena-photo-panel.jpg" alt="Preena photography direction: product, on-model, detail, editorial" loading="lazy"></div><figcaption class="cap">Photography &middot; product, on-model, detail and editorial</figcaption></figure>
+    </div>
+
+    <h3 class="display sub">Motion graphics</h3>
+    <p class="muted" style="margin-bottom:20px">Vertical films I designed and edited, built from the same type, color and paper-card system: typography, UI motion and product imagery.</p>
+    <div class="motion">
+      <figure><div class="film"><video playsinline preload="none" poster="assets/video/why-preena.jpg" src="assets/video/why-preena.mp4" aria-label="Why Preena film"></video><button class="playbtn" type="button" aria-label="Play Why Preena"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></button></div><figcaption><b>Product</b>Why Preena &middot; 38s</figcaption></figure>
+      <figure><div class="film"><video playsinline preload="none" poster="assets/video/svc-service-why.jpg" src="assets/video/svc-service-why.mp4" aria-label="Listing photo service film"></video><button class="playbtn" type="button" aria-label="Play listing photo film"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></button></div><figcaption><b>Listing photos</b>Every photo, ready to sell &middot; 30s</figcaption></figure>
+      <figure><div class="film"><video playsinline preload="none" poster="assets/video/svc-creative.jpg" src="assets/video/svc-creative.mp4" aria-label="Creative direction service film"></video><button class="playbtn" type="button" aria-label="Play creative direction film"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></button></div><figcaption><b>Creative direction</b>You choose, we refine &middot; 31s</figcaption></figure>
+      <figure><div class="film"><video playsinline preload="none" poster="assets/video/svc-website.jpg" src="assets/video/svc-website.mp4" aria-label="Website service film"></video><button class="playbtn" type="button" aria-label="Play website film"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></button></div><figcaption><b>Website</b>We design it with you &middot; 31s</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FORME -->
+<section id="forme" class="dark-band">
+  <div class="wrap">
+    <div class="kicker">02 &middot; Jewelry brand system</div>
+    <h2 class="display">Forme Studio</h2>
+    <p class="dek">&ldquo;Everyday jewelry, refined in form.&rdquo; One quiet serif lockup, a cream and botanical-green palette and soft natural light, carried from print to storefront to campaign.</p>
+    <div class="grid g3" style="margin-top:32px">
+      <figure><img src="assets/img/forme-logo-lockup.jpg" alt="Forme Studio logo lockup" loading="lazy"><figcaption class="cap">Lockup &amp; tagline</figcaption></figure>
+      <figure><img src="assets/img/forme-postcard-green.jpg" alt="Forme Studio About the Collection card on green" loading="lazy"><figcaption class="cap">Insert card &middot; green</figcaption></figure>
+      <figure><img src="assets/img/forme-postcard-model.jpg" alt="Forme Studio postcard with model" loading="lazy"><figcaption class="cap">Postcard &middot; 5.5 &times; 4.25</figcaption></figure>
+    </div>
+    <div class="grid g3" style="margin-top:16px">
+      <figure><img src="assets/img/forme-display-cards.jpg" alt="Forme Studio earring display cards" loading="lazy"><figcaption class="cap">Earring display cards</figcaption></figure>
+      <figure><img src="assets/img/forme-branded-cards.jpg" alt="Forme Studio branded cards range" loading="lazy"><figcaption class="cap">Card system across the range</figcaption></figure>
+      <figure><img src="assets/img/forme-postcard-flower.jpg" alt="Forme Studio card: Everyday jewelry, refined in form" loading="lazy"><figcaption class="cap">Card &middot; 3.5 &times; 2</figcaption></figure>
+    </div>
+
+    <h3 class="display sub">Storefront</h3>
+    <div class="phones">
+      <img src="assets/img/web-home.jpg" alt="Forme Studio storefront home on mobile" loading="lazy">
+      <img src="assets/img/web-collection.jpg" alt="Forme Studio Sculptural collection page on mobile" loading="lazy">
+      <img src="assets/img/web-product.jpg" alt="Forme Studio product page on mobile" loading="lazy">
+    </div>
+    <p class="cap">Shopify storefront &middot; home, collection, product, mobile first</p>
+
+    <h3 class="display sub">Campaign system &middot; Sculptural Flow</h3>
+    <div class="grid g2">
+      <figure><img src="assets/img/ecosystem-1.jpg" alt="Feed, Story, PDP and web hero layouts" loading="lazy"><figcaption class="cap">Feed &middot; Story &middot; PDP &middot; web hero</figcaption></figure>
+      <figure><img src="assets/img/ecosystem-2.jpg" alt="Email and display ad layouts" loading="lazy"><figcaption class="cap">Email &middot; 1:1 &middot; 300&times;250 &middot; 728&times;90 &middot; 320&times;50</figcaption></figure>
+    </div>
+    <p class="muted" style="margin-top:10px;font-size:14px">Email and ad units are layout studies built from the campaign assets.</p>
+  </div>
+</section>
+
+<!-- DOTY -->
+<section id="doty">
+  <div class="wrap">
+    <div class="kicker">03 &middot; Packaging &amp; print</div>
+    <h2 class="display">Doty Chou Objects</h2>
+    <p class="dek">A black-and-white packaging system for handmade concrete jewelry: gift bag, drawer boxes, thank-you card and collection display card.</p>
+    <figure style="margin-top:32px"><img src="assets/img/gs-packaging.jpg" alt="Doty Chou Objects packaging system" loading="lazy"></figure>
+    <p class="cap">Packaging &amp; print collateral, designed in-house</p>
+    <div class="grid g4" style="margin-top:20px">
+      <figure style="grid-column:span 2"><img src="assets/img/gs-hero.jpg" alt="Glass Sphere collection still life" loading="lazy"></figure>
+      <figure><img src="assets/img/gs-portrait-sun.jpg" alt="Glass Sphere necklace on model" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;height:100%"></figure>
+      <figure><img src="assets/img/gs-white-blazer.jpg" alt="Glass Sphere pendant on model" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;height:100%"></figure>
+    </div>
+    <p class="cap">Glass Sphere collection &middot; concrete, glass and 24k gold foil</p>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="kicker">Contact</div>
+    <div class="display" style="margin:10px 0 20px">Let&rsquo;s talk</div>
+    <p>Email <a href="mailto:doty1021@gmail.com">doty1021@gmail.com</a> &middot; <a href="https://www.linkedin.com/in/dorothy-chou-447344b1/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://dorothy-chou.github.io/ai-production/" target="_blank" rel="noopener">AI production work</a></p>
+    <p class="muted" style="margin-top:24px;font-size:13px">&copy; 2026 Dorothy Chou</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.film').forEach(function(f){
+  var v=f.querySelector('video'),b=f.querySelector('.playbtn');if(!v||!b)return;
+  b.addEventListener('click',function(){v.controls=true;f.classList.add('playing');var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play();});});
+  v.addEventListener('ended',function(){f.classList.remove('playing');v.controls=false;});
+});
+</script>
+</body>
+</html>
